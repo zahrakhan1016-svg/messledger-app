@@ -1,0 +1,6 @@
+{
+  "name": "MessLedger",
+  "description": "IMSciences Girls Hostel Peshawar mess transparency, student arrears tracking, 3-way dispatch vs. kitchen receipt auditing, and AI-assisted monthly reconciliation reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
